@@ -3,6 +3,11 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="島餃製造所・手作鍋貼。每日現包、現點現煎，把日常煎成金黃。探索菜單、冷凍禮盒與門市。">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1a110b">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="島餃製造所"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/icons/favicon-48.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <title>島餃製造所｜把日常，煎成金黃</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
@@ -206,6 +211,7 @@ new IntersectionObserver(function(e){vis=e[0].isIntersecting;sync()},{threshold:
 document.addEventListener('visibilitychange',sync);
 })();
 </script>
+<script>if('serviceWorker' in navigator&&location.protocol!=='file:'){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
 <a class="book-fab" href="https://calendar.app.google/j5oLcfc4mb3RJBuNA" target="_blank" rel="noopener noreferrer" aria-label="線上預約（另開新視窗）"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>預約</a>
 </body>
 </html>
