@@ -120,7 +120,7 @@ const products=[
 const stores=[{name:'大安旗艦店',address:'台北市大安區永康街 12 號（示意）',phone:'02-2345-6789',hours:'每日 11:00–14:30 / 17:00–20:30',query:'台北市大安區永康街'}, {name:'信義概念店',address:'台北市信義區松仁路 58 號（示意）',phone:'02-2345-6790',hours:'每日 11:00–21:00',query:'台北市信義區松仁路'}];
 const $=id=>document.getElementById(id),money=n=>`NT$ ${n.toLocaleString('zh-TW')}`;
 // 貼上 Google Apps Script 部署後的網址（結尾為 /exec）。留空則維持「模擬結帳」。
-const ORDER_ENDPOINT='';
+const ORDER_ENDPOINT='https://script.google.com/macros/s/AKfycbynaZrUDu8UGTiu0rtixyWJfgp3z3mGR-LcMXdesKt8yhMVIGAuNjwNUkYmampHZm3hxw/exec';
 let submitting=false;
 let cart={},activePanel=null,returnFocus=null,toastTimer;
 function icons(){if(window.lucide)lucide.createIcons()}
